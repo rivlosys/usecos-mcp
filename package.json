@@ -1,11 +1,12 @@
 {
   "name": "usecos-mcp",
-  "version": "1.0.0",
+  "mcpName": "io.github.rivlosys/usecos-mcp",
+  "version": "1.0.1",
   "description": "Official UseCOS MCP server for deterministic Canadian mortgage, renewal, paycheck tax, GST/HST, auto loan, and ISO 3779 VIN calculations.",
   "type": "module",
   "main": "./dist/index.js",
   "bin": {
-    "usecos-mcp": "./dist/index.js"
+    "usecos-mcp": "dist/index.js"
   },
   "files": [
     "dist",
