@@ -3,12 +3,18 @@
   "name": "io.github.rivlosys/usecos-mcp",
   "title": "UseCOS Canadian Finance & VIN Calculators",
   "description": "Canadian mortgage, OSFI B-20 stress test, paycheck tax, GST/HST, auto loan & VIN tools.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://usecos.app",
   "repository": {
     "url": "https://github.com/rivlosys/usecos-mcp",
     "source": "github"
   },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://usecos.app/api/mcp"
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",
