@@ -17,9 +17,23 @@ All calculations run locally using the exact open-source TypeScript engines powe
 
 ## Quick Start
 
-### Claude Desktop / Cursor / Windsurf
+### Zero-Install Remote Endpoint (Streamable HTTP)
 
-Add `usecos` to your MCP configuration:
+No Node.js install required — connect directly to the live hosted endpoint:
+
+```json
+{
+  "mcpServers": {
+    "usecos": {
+      "url": "https://usecos.app/api/mcp"
+    }
+  }
+}
+```
+
+### Local (stdio via `npx`)
+
+Add `usecos` to your Claude Desktop / Cursor / Windsurf MCP configuration:
 
 ```json
 {
